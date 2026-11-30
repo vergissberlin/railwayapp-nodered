@@ -15,7 +15,7 @@
         "@flowfuse/node-red-dashboard": "^1.34.1",
         "@vergissberlin/node-red-contrib-mjml": "^1.3.1",
         "bcryptjs": "^3.0.3",
-        "node-red": "^5.0.9",
+        "node-red": "^5.0.10",
         "node-red-contrib-ngrok": "^3.2.0",
         "when": "^3.7.8"
     },
