@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.12](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.11...railwayapp-nodered-v0.2.12) (2026-11-30)
+
+
+### Chores
+
+* **deps:** bump the npm_and_yarn group across 1 directory with 3 updates ([#47](https://github.com/vergissberlin/railwayapp-nodered/issues/47)) ([bddd18d](https://github.com/vergissberlin/railwayapp-nodered/commit/bddd18db5ecbcbc527a11fd02dad846108e8ca4c))
+
 ## [0.2.11](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.10...railwayapp-nodered-v0.2.11) (2026-11-30)
 
 
