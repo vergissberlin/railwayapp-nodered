@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.13](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.12...railwayapp-nodered-v0.2.13) (2026-12-07)
+
+
+### Chores
+
+* **deps:** bump the npm_and_yarn group across 1 directory with 2 updates ([#52](https://github.com/vergissberlin/railwayapp-nodered/issues/52)) ([b1326f2](https://github.com/vergissberlin/railwayapp-nodered/commit/b1326f239fac0f3685af76f0c4237a36451b7895))
+* **deps:** update dependency @flowfuse/node-red-dashboard to v1.38.0 ([#49](https://github.com/vergissberlin/railwayapp-nodered/issues/49)) ([98c05aa](https://github.com/vergissberlin/railwayapp-nodered/commit/98c05aa30e950040bb8976cb28682bea008204dc))
+
 ## [0.2.12](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.11...railwayapp-nodered-v0.2.12) (2026-11-30)
 
 
