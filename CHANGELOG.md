@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.14](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.13...railwayapp-nodered-v0.2.14) (2026-12-14)
+
+
+### Chores
+
+* **deps:** update dependency @flowfuse/node-red-dashboard to v1.39.0 ([#53](https://github.com/vergissberlin/railwayapp-nodered/issues/53)) ([13f7db3](https://github.com/vergissberlin/railwayapp-nodered/commit/13f7db3e197cc3057e3596e12067f0ab4b4cc47f))
+
 ## [0.2.13](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.12...railwayapp-nodered-v0.2.13) (2026-12-07)
 
 
