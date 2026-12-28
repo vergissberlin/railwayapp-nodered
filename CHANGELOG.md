@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.15](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.14...railwayapp-nodered-v0.2.15) (2026-12-28)
+
+
+### Chores
+
+* **deps:** bump ws ([#56](https://github.com/vergissberlin/railwayapp-nodered/issues/56)) ([893eb70](https://github.com/vergissberlin/railwayapp-nodered/commit/893eb707cbddaa1b824d18ad802b9827c71faac2))
+* **deps:** update dependency @flowfuse/node-red-dashboard to v1.41.0 ([#55](https://github.com/vergissberlin/railwayapp-nodered/issues/55)) ([d1bd6c5](https://github.com/vergissberlin/railwayapp-nodered/commit/d1bd6c56d406b6f86d109e0dc17c13542a91d818))
+
 ## [0.2.14](https://github.com/vergissberlin/railwayapp-nodered/compare/railwayapp-nodered-v0.2.13...railwayapp-nodered-v0.2.14) (2026-12-14)
 
 
